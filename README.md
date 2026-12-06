@@ -9,8 +9,8 @@
 [![License](https://shields.io)](#)
 [![Encryption](https://shields.io)](#)
 
-[OfficialWebsite](https://forge.intelis.in/stratum.html) • [DownloadReleases](https://github.com) • [ReportBug](https://github.com)
- ####Application For Android and Apple coming soon...
+[Official-Website](https://forge.intelis.in/stratum.html) • [Download-Releases](https://github.com) • [Report-Bug](https://github.com)
+ #### Application For Android and Apple coming soon...
 </div>
 
 ---
